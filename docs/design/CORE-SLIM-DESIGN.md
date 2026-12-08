@@ -8,7 +8,7 @@ A marketplace plugin is files that Claude Code loads: skills (markdown), command
 
 | Layer | Examples | Can leave core via marketplace? |
 |---|---|---|
-| A. Procedure and guidance | skills, command prompts, agent docs, usage guides, setup guides | Yes, fully. This is what the 22 plugins in this repo are. |
+| A. Procedure and guidance | skills, command prompts, agent docs, usage guides, setup guides | Yes, fully. This is what the 20 plugins in this repo are. |
 | B. Out-of-process helpers | memory CLI (Python), free-pipeline scripts, remote relay scripts, tagger build script | Yes, as plugins that ship scripts, with a bundled fallback (section 4). |
 | C. In-app compiled code | terminal, control socket, MCP helper, browser, controller, notes, to-dos, schedule, guards | No. Stays, by design (section 1). |
 
@@ -51,7 +51,7 @@ Honest consequence: the Swift app does not become "empty"; the repository around
 4. Inside a Claude Code session the equivalent is `/plugin marketplace add OWNER/REPO` and `/plugin install <name>@floaterm-skills`.
 
 ### 2.2 Version pinning
-- **Marketplace pin.** The app's recommended-set file carries a reviewed commit SHA for the marketplace repo and registers the marketplace with `ref` = that SHA (the docs call this out: a full commit SHA as `ref`; needs Claude Code 2.1.324 or newer; older versions cannot load a marketplace pinned this way). Relative-path plugins inherit the marketplace commit, so one SHA pins all 22 plugins.
+- **Marketplace pin.** The app's recommended-set file carries a reviewed commit SHA for the marketplace repo and registers the marketplace with `ref` = that SHA (the docs call this out: a full commit SHA as `ref`; needs Claude Code 2.1.324 or newer; older versions cannot load a marketplace pinned this way). Relative-path plugins inherit the marketplace commit, so one SHA pins all 20 plugins.
 - **Plugin versions.** Each plugin's `plugin.json` carries `version` (all start at 0.1.0). Bump it on every change, because installed copies are cached and only update when the version changes.
 - **Compatibility.** Entries may set `engines.claude-code` (Claude Code version range). The minimum FloaTerm version a plugin needs goes into the entry's free-form `metadata` (Claude Code ignores it, the app reads it). A plugin that needs a tool the running app lacks is not offered.
 - **Recommended-set file** (bundled in the app, design): list of `{name, minVersion, marketplaceSha}`. The app compares it with `claude plugin list` and shows "update available" or "up to date". Moving the pinned SHA is a release step done after review of the diff, never automatic.

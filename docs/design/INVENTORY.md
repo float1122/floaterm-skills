@@ -4,7 +4,7 @@ Source: the public FloaTerm repository (read-only checkout). Method: every Swift
 
 **Result: 40 modules found, 38 read, 2 not read** (M39 upstream terminal core and M40 upstream macOS UI are the Ghostty fork's own code; only counted, not opened). Of the 38 read, 7 were read at code level or in full (M03 partly, M19, M23, M26, M27 partly, M35, M36), the rest at header-comment or documentation level. Header-level means purpose and boundaries are known, not every branch of the code.
 
-Skill candidates: 22 plugins result from these modules (section 3). Module counts: 24 modules contribute at least one skill, 15 do not.
+Skill candidates: 20 plugins result from these modules (section 3). Module counts: 24 modules contribute at least one skill, 15 do not.
 
 ## 1. Modules by source
 
