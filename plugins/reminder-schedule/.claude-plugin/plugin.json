@@ -1,0 +1,14 @@
+{
+  "name": "reminder-schedule",
+  "version": "0.1.0",
+  "description": "Schedule a reminder that survives restarts and account changes (once or repeating).",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "schedule",
+    "api"
+  ]
+}

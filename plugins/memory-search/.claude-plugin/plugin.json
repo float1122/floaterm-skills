@@ -1,0 +1,14 @@
+{
+  "name": "memory-search",
+  "version": "0.1.0",
+  "description": "Search and recall shared long-term memory with the mem CLI (search, recall, expand, topic, retire).",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "memory",
+    "cli"
+  ]
+}

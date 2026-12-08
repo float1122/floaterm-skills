@@ -1,0 +1,14 @@
+{
+  "name": "controller-dispatch",
+  "version": "0.1.0",
+  "description": "Coordinate other FloaTerm panes as the controller: register to-dos, send one line to an idle pane, verify results.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "controller",
+    "api"
+  ]
+}

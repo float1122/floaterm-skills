@@ -1,0 +1,14 @@
+{
+  "name": "outbound-text-check",
+  "version": "0.1.0",
+  "description": "Check text for secrets, personal details and internal infrastructure before it leaves the machine (messages, issues, PRs, public docs).",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "safety",
+    "standalone"
+  ]
+}

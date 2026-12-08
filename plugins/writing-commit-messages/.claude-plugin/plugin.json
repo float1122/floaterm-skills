@@ -1,0 +1,14 @@
+{
+  "name": "writing-commit-messages",
+  "version": "0.1.0",
+  "description": "Write a Git commit message in subsystem-prefix style.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "git",
+    "standalone"
+  ]
+}

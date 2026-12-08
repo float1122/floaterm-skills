@@ -1,0 +1,208 @@
+{
+  "name": "floaterm-skills",
+  "description": "Small Claude Code skills split out of FloaTerm. Pure-procedure skills work anywhere; skills tagged api need a running FloaTerm.",
+  "owner": {
+    "name": "Floaterm contributors"
+  },
+  "plugins": [
+    {
+      "name": "work-weight",
+      "source": "./plugins/work-weight",
+      "description": "Decide a tradeoff by building two weights and comparing them.",
+      "category": "decision",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
+    },
+    {
+      "name": "writing-commit-messages",
+      "source": "./plugins/writing-commit-messages",
+      "description": "Write a Git commit message in subsystem-prefix style.",
+      "category": "git",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
+    },
+    {
+      "name": "branch-review",
+      "source": "./plugins/branch-review",
+      "description": "Review the changes on the current Git branch against its base and write a findings summary without writing code.",
+      "category": "git",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
+    },
+    {
+      "name": "redact-secrets",
+      "source": "./plugins/redact-secrets",
+      "description": "Scan or mask secret-shaped values in text before storing, logging, pasting or sending it.",
+      "category": "safety",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
+    },
+    {
+      "name": "outbound-text-check",
+      "source": "./plugins/outbound-text-check",
+      "description": "Check text for secrets, personal details and internal infrastructure before it leaves the machine (messages, issues, PRs, public docs).",
+      "category": "safety",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
+    },
+    {
+      "name": "context-handoff",
+      "source": "./plugins/context-handoff",
+      "description": "Write a short handoff note before the context is compacted or the session restarts.",
+      "category": "workflow",
+      "tags": [
+        "floaterm"
+      ]
+    },
+    {
+      "name": "remote-host-setup",
+      "source": "./plugins/remote-host-setup",
+      "description": "Set up another machine as a remote host reachable over ssh/Tailscale with the floaterm-relay mailbox.",
+      "category": "setup",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
+    },
+    {
+      "name": "floaterm-install",
+      "source": "./plugins/floaterm-install",
+      "description": "Build and install FloaTerm from source on a Mac, one verified step at a time.",
+      "category": "setup",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
+    },
+    {
+      "name": "pane-notes",
+      "source": "./plugins/pane-notes",
+      "description": "Keep notes that survive compaction and restarts (task and carry slots).",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "my-todos",
+      "source": "./plugins/my-todos",
+      "description": "Report work through your own to-do list: list, start, finish, block, and register jobs given directly.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "memory-search",
+      "source": "./plugins/memory-search",
+      "description": "Search and recall shared long-term memory with the mem CLI (search, recall, expand, topic, retire).",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "cli"
+      ]
+    },
+    {
+      "name": "pane-browser-loop",
+      "source": "./plugins/pane-browser-loop",
+      "description": "Drive the pane's embedded browser with snapshot, click and type, and close it when done.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "browser-secret-fill",
+      "source": "./plugins/browser-secret-fill",
+      "description": "Fill a password or secret field without the value passing through the model, using a 0600 file or Keychain item bound to one origin.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "ask-owner",
+      "source": "./plugins/ask-owner",
+      "description": "Ask the human about something on screen that you must not solve yourself (CAPTCHA, 2FA code, unclear choice) and act on the reply.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "reminder-schedule",
+      "source": "./plugins/reminder-schedule",
+      "description": "Schedule a reminder that survives restarts and account changes (once or repeating).",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "controller-dispatch",
+      "source": "./plugins/controller-dispatch",
+      "description": "Coordinate other FloaTerm panes as the controller: register to-dos, send one line to an idle pane, verify results.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "event-feed-reader",
+      "source": "./plugins/event-feed-reader",
+      "description": "Read the FloaTerm event feed with a cursor instead of polling.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "assistant-errand-guard",
+      "source": "./plugins/assistant-errand-guard",
+      "description": "Run errands (login, signup, purchase, send, post, call, delete) in an assistant pane with a human confirmation before each guarded action.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "peer-request",
+      "source": "./plugins/peer-request",
+      "description": "Send a collaboration request or reply to a paired FloaTerm on another machine, with secret and personal-detail checks.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "session-presets",
+      "source": "./plugins/session-presets",
+      "description": "Save the current Claude session as a launch preset and reopen presets later.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    }
+  ]
+}

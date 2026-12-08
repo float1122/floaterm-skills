@@ -1,0 +1,14 @@
+{
+  "name": "my-todos",
+  "version": "0.1.0",
+  "description": "Report work through your own to-do list: list, start, finish, block, and register jobs given directly.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "todos",
+    "api"
+  ]
+}

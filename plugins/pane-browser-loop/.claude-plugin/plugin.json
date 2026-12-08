@@ -1,0 +1,14 @@
+{
+  "name": "pane-browser-loop",
+  "version": "0.1.0",
+  "description": "Drive the pane's embedded browser with snapshot, click and type, and close it when done.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "browser",
+    "api"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ask-owner",
+  "version": "0.1.0",
+  "description": "Ask the human about something on screen that you must not solve yourself (CAPTCHA, 2FA code, unclear choice) and act on the reply.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "browser",
+    "api"
+  ]
+}

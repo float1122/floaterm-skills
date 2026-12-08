@@ -1,0 +1,13 @@
+{
+  "name": "context-handoff",
+  "version": "0.1.0",
+  "description": "Write a short handoff note before the context is compacted or the session restarts.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "workflow"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "redact-secrets",
+  "version": "0.1.0",
+  "description": "Scan or mask secret-shaped values in text before storing, logging, pasting or sending it.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "safety",
+    "standalone"
+  ]
+}

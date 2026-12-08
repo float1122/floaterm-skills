@@ -1,0 +1,14 @@
+{
+  "name": "work-weight",
+  "version": "0.1.0",
+  "description": "Decide a tradeoff by building two weights and comparing them.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "decision",
+    "standalone"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "floaterm-install",
+  "version": "0.1.0",
+  "description": "Build and install FloaTerm from source on a Mac, one verified step at a time.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "setup",
+    "standalone"
+  ]
+}

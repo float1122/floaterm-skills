@@ -1,0 +1,14 @@
+{
+  "name": "assistant-errand-guard",
+  "version": "0.1.0",
+  "description": "Run errands (login, signup, purchase, send, post, call, delete) in an assistant pane with a human confirmation before each guarded action.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "assistant",
+    "api"
+  ]
+}

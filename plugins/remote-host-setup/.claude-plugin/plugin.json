@@ -1,0 +1,14 @@
+{
+  "name": "remote-host-setup",
+  "version": "0.1.0",
+  "description": "Set up another machine as a remote host reachable over ssh/Tailscale with the floaterm-relay mailbox.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "setup",
+    "standalone"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "pane-notes",
+  "version": "0.1.0",
+  "description": "Keep notes that survive compaction and restarts (task and carry slots).",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "notes",
+    "api"
+  ]
+}

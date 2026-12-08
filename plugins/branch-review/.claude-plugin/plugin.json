@@ -1,0 +1,14 @@
+{
+  "name": "branch-review",
+  "version": "0.1.0",
+  "description": "Review the changes on the current Git branch against its base and write a findings summary without writing code.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "git",
+    "standalone"
+  ]
+}

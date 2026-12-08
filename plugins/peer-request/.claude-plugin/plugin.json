@@ -1,0 +1,14 @@
+{
+  "name": "peer-request",
+  "version": "0.1.0",
+  "description": "Send a collaboration request or reply to a paired FloaTerm on another machine, with secret and personal-detail checks.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "peer",
+    "tailscale"
+  ]
+}

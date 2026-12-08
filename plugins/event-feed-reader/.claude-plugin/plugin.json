@@ -1,0 +1,14 @@
+{
+  "name": "event-feed-reader",
+  "version": "0.1.0",
+  "description": "Read the FloaTerm event feed with a cursor instead of polling.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "events",
+    "api"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "session-presets",
+  "version": "0.1.0",
+  "description": "Save the current Claude session as a launch preset and reopen presets later.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "presets",
+    "api"
+  ]
+}

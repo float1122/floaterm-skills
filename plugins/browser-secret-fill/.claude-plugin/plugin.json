@@ -1,0 +1,14 @@
+{
+  "name": "browser-secret-fill",
+  "version": "0.1.0",
+  "description": "Fill a password or secret field without the value passing through the model, using a 0600 file or Keychain item bound to one origin.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "browser",
+    "api"
+  ]
+}
