@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "description": "Tier routing table. Engines are tried in the listed order; the first handoff engine stops the run.",
+  "data_classes": {
+    "public": "goes into a customer-facing product or content",
+    "internal": "your own work text with no personal data and no secrets (default)",
+    "sensitive": "personal data or private code: only engines that keep it on your machine or inside your own account",
+    "secret": "keys, tokens, passwords: never sent to any engine, handled by the main session only"
+  },
+  "engines": {
+    "local-llm": {
+      "kind": "local",
+      "cmd": "$HOME/bin/local-llm.sh",
+      "args": [],
+      "what": "Your own wrapper around a model running on this machine (instruction is the last argument, body on stdin)",
+      "data_ok": ["public", "internal", "sensitive"]
+    },
+    "gemini": {
+      "kind": "local",
+      "cmd": "gemini",
+      "args": ["-p"],
+      "what": "Gemini CLI, text only. Check the flags of your installed version",
+      "data_ok": ["public", "internal"]
+    },
+    "codex": {
+      "kind": "local",
+      "cmd": "codex",
+      "args": ["exec"],
+      "what": "Codex CLI, non-interactive. Check the flags of your installed version",
+      "data_ok": ["public", "internal"]
+    },
+    "claude": {
+      "kind": "handoff",
+      "to": "main session",
+      "how": "Spawn a Claude subagent for the work, then a separate reviewer subagent for the diff",
+      "data_ok": ["public", "internal", "sensitive", "secret"]
+    }
+  },
+  "tiers": {
+    "chore": {
+      "desc": "translation, summary, classification, copy polishing, research cleanup",
+      "engines": ["local-llm", "gemini", "claude"]
+    },
+    "small-edit": {
+      "desc": "typo, wording, small bug, test top-up, docs",
+      "engines": ["codex", "gemini", "claude"]
+    },
+    "implementation": {
+      "desc": "normal implementation that is not money, auth, security or deploy",
+      "engines": ["gemini", "codex", "claude"]
+    },
+    "critical": {
+      "desc": "hard work, security, auth, payments, deploy scripts, irreversible changes",
+      "engines": ["claude"]
+    },
+    "audit": {
+      "desc": "full audit or long code read",
+      "data": "internal",
+      "engines": ["codex", "claude"]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "muse-web-engine",
+  "version": "0.1.0",
+  "description": "Drive a web chat AI service through your own logged-in Chrome over CDP and use it as one more backend for light LLM jobs.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "cdp",
+    "chrome",
+    "llm"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ai-task-routing",
+  "version": "0.1.0",
+  "description": "Route each job to the cheapest engine that is good enough, by tier and data class, before spending the expensive model.",
+  "author": {
+    "name": "Floaterm contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "floaterm",
+    "routing",
+    "llm",
+    "cost"
+  ]
+}

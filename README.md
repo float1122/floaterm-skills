@@ -35,6 +35,8 @@ Works anywhere (procedure only):
 | remote-host-setup | Set up another machine as a remote host (ssh, Tailscale, mailbox) |
 | floaterm-install | Build and install FloaTerm from source, step by step |
 | memory-search | Search the shared memory with the `mem` CLI (needs the CLI and DB) |
+| muse-web-engine | Use a web chat AI through your own logged-in Chrome (CDP) as a light-LLM backend |
+| [ai-task-routing](docs/guides/ai-routing.md) | Route each job to the cheapest good-enough engine by tier and data class |
 
 Needs a running FloaTerm (api):
 
@@ -51,6 +53,7 @@ Needs a running FloaTerm (api):
 | assistant-errand-guard | Errands with a human confirmation before guarded actions |
 | peer-request | Collaboration requests to a paired FloaTerm |
 | session-presets | Save a session as a preset and reopen presets |
+| [external-assistant-connect](docs/guides/external-assistant.md) | Connect an outside AI assistant through the external port and hand it to-dos |
 
 ## Reserved slot: `book-daily`
 

@@ -203,6 +203,36 @@
         "floaterm",
         "api"
       ]
+    },
+    {
+      "name": "external-assistant-connect",
+      "source": "./plugins/external-assistant-connect",
+      "description": "Connect an outside AI assistant to FloaTerm through the external port: tunnel, token, to-do round trip, troubleshooting.",
+      "category": "floaterm",
+      "tags": [
+        "floaterm",
+        "api"
+      ]
+    },
+    {
+      "name": "muse-web-engine",
+      "source": "./plugins/muse-web-engine",
+      "description": "Drive a web chat AI service through your own logged-in Chrome over CDP and use it as one more backend for light LLM jobs.",
+      "category": "workflow",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
+    },
+    {
+      "name": "ai-task-routing",
+      "source": "./plugins/ai-task-routing",
+      "description": "Route each job to the cheapest engine that is good enough, by tier and data class, before spending the expensive model.",
+      "category": "workflow",
+      "tags": [
+        "floaterm",
+        "standalone"
+      ]
     }
   ]
 }
